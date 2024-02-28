@@ -13,7 +13,7 @@ The demonstrative, relative, negative and indefinite can be imported like in thi
 тия=this (plural), short form
 ония=that (plural), short form
 ~~~
-Other pronouns should already be in the flashcard database. If you find that some are missing, just create a task issue and I will add them.
+Other pronouns like possessive, personal and interrogative ones should already be in the flashcard database. If you find that some are missing, just create a task issue and I will add them.
 
 # Why common surnames and names can't be imported?
 
