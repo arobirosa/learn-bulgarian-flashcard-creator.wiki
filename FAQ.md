@@ -1,4 +1,4 @@
-# Why pronouns and numerals can't be imported?
+# Why pronouns can't be imported?
 
 The demonstrative, relative, negative and indefinite can be imported like in this example:
 ~~~
