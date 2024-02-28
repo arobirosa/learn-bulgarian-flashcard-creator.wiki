@@ -15,7 +15,7 @@ For example, if you try to import these demonstrative pronouns with this file:
 тия=this (plural), short form=expression
 ония=that (plural), short form=expression
 ~~~
-You will get the error: "ERROR: The following word wasn't found" because the flashcard creator must store all 8 words like 2 rows on the table nouns. 
+You will get the error: "ERROR: The following word wasn't found" because the flashcard creator must store all 8 words like 2 rows on the table adjetives. 
 
 All the pronouns should be already in the flashcard database because they are learned in levels A1 and A2. If you find anyone missing, just create a task issue and I will add them.
 
